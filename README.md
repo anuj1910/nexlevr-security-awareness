@@ -8,7 +8,7 @@
 ---
 
 ## Overview
-This repository documents my deliverables for the **Cyber & AI Security · Security Awareness (Intermediate Track)** internship at **NEXLEVR**[cite: 1]. The track focuses on translating practical cybersecurity and AI safety concepts into structured awareness campaigns, bite-sized educational content, and measurable outreach.
+This repository documents my deliverables for the **Cyber & AI Security · Security Awareness (Intermediate Track)** internship at **NEXLEVR**. The track focuses on translating practical cybersecurity and AI safety concepts into structured awareness campaigns, bite-sized educational content, and measurable outreach.
 
 ---
 
@@ -16,8 +16,8 @@ This repository documents my deliverables for the **Cyber & AI Security · Secur
 
 | Task | Title | Deliverable | Status |
 | :--- | :--- | :--- | :--- |
-| **Task 1** | **Awareness Campaign Plan** | [4-Week Cyber & AI Security Campaign Plan](./task-1-campaign-plan/awareness-campaign-plan.md) | ✅ Completed |
-| **Task 2** | **Micro-Content Series** | 4-Week Educational Lessons + Interactive Polls/Quizzes (`./task-2-micro-content-series/`) | ⏳ In Progress |
+| **Task 1** | **Awareness Campaign Plan** | [4-Week Cyber & AI Security Campaign Plan](./task-1-campaign-plan/task-1-awareness-campaign-plan.md) | ✅ Completed |
+| **Task 2** | **Micro-Content Series** | [4-Week Micro-Content Series & Polls/Quizzes](./task-2-micro-content-series/micro-content-series.md) | ⏳ In Progress |
 | **Task 3** | **Run & Measure a Mini Campaign** | 2-Week Live Campaign Before/After Report & Metrics (`./task-3-mini-campaign-results/`) | 🔜 Upcoming |
 
 ---
@@ -28,8 +28,8 @@ This repository documents my deliverables for the **Cyber & AI Security · Secur
 nexlevr-security-awareness/
 ├── README.md
 ├── task-1-campaign-plan/
-│   └── awareness-campaign-plan.md
+│   └── task-1-awareness-campaign-plan.md
 ├── task-2-micro-content-series/
-│   └── (weekly lessons, visuals, and polls/quizzes)
+│   └── micro-content-series.md
 └── task-3-mini-campaign-results/
     └── (2-week campaign metrics spreadsheet and summary report)
