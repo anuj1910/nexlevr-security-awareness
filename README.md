@@ -18,7 +18,7 @@ This repository documents my deliverables for the **Cyber & AI Security · Secur
 | :--- | :--- | :--- | :--- |
 | **Task 1** | **Awareness Campaign Plan** | [4-Week Cyber & AI Security Campaign Plan](./task-1-campaign-plan/task-1-awareness-campaign-plan.md) | ✅ Completed |
 | **Task 2** | **Micro-Content Series** | [4-Week Micro-Content Series & Polls/Quizzes](./task-2-micro-content-series/micro-content-series.md) | ✅ Completed |
-| **Task 3** | **Run & Measure a Mini Campaign** | 2-Week Live Campaign Before/After Report & Metrics (`./task-3-mini-campaign-results/`) | 🔜 Upcoming |
+| **Task 3** | **Run & Measure a Mini Campaign** | [2-Week Mini Campaign Report & Metrics](./task-3-mini-campaign-results/task-3-campaign-report.md) ([Excel Sheet](./task-3-mini-campaign-results/nexlevr-task-3-campaign-metrics.xlsx)) | ✅ Completed |
 
 ---
 
@@ -30,6 +30,8 @@ nexlevr-security-awareness/
 ├── task-1-campaign-plan/
 │   └── task-1-awareness-campaign-plan.md
 ├── task-2-micro-content-series/
-│   └── micro-content-series.md
+│   ├── micro-content-series.md
+│   └── ai-safe-and-smart-carousel.pdf
 └── task-3-mini-campaign-results/
-    └── (2-week campaign metrics spreadsheet and summary report)
+    ├── task-3-campaign-report.md
+    └── nexlevr-task-3-campaign-metrics.xlsx
